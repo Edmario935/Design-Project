@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>RESULTS - Home</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body class="main-bckgrnd-img">
+    <header>
+        <div class="nav-container">
+            <!-- links to homepage -->
+            <div class="logo-container">
+                <a href="index.html" class="logo"><img src="RESULTS__UFC__logo-removebg-preview.png" alt="LOGO"></a>
+            </div>
+            <nav>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="rankings.html">Rankings</a></li>
+                    <li><a href="athletes.html">Athletes</a></li>
+                    <li><a href="signup.html">Sign Up</a></li>
+                </ul>
+            </nav>
+            <div>
+                <a href="#" id="loginBtn" class="login-button">LOGIN</a>
+            </div>
+        </div>
+    </header>
+
+    <!--title for homepage-->
+    <div>
+        <h1 class="main-title">Recent Fights</h1>
+    </div>
+
+    <main class="main-body">
+        <div class="search-bar">
+
+            <!--using AI for Search bar-->
+            <div class="search">
+                <form action="https://www.google.com/search" method="GET">
+                    <input type="search" name="q" placeholder="Search Google" required>
+                <button type="submit">Search</button>
+                </form>
+            </div>
+            <!--end of using AI for Search Bar-->   
+        </div>
+
+        <div class="UFC-fightnight">  
+            <h1>UFC FIGHT NIGHT: ALLEN VS. COSTA</h1>
+        </div>
+
+        <!-- Recent fights-->
+        <section class="recent-fights">
+            <table class="home-table">
+                <tbody>
+                    <tr class="fight-row">
+                        <td class="fighter-img fighter-image-left-1"></td>
+                        <td class="name">Arnold Allen</td>
+                        <td class="result-type">KO/TKO · R2 04:29</td>
+                        <td class="name">Melquizael Costa</td>
+                        <td class="fighter-img fighter-image-right-1"></td>
+                    </tr>
+                    <tr class="fight-row">
+                        <td class="fighter-img fighter-image-left-2"></td>
+                        <td class="name">Choi Doo-ho</td>
+                        <td class="result-type">KO/TKO · R2 04:29</td>
+                        <td class="name">Daniel Santos</td>
+                        <td class="fighter-img fighter-image-right-2"></td>
+                    </tr>
+                    <tr class="fight-row">
+                        <td class="fighter-img fighter-image-left-3"></td>
+                        <td class="name">Malcolm Wellmaker</td>
+                        <td class="result-type">Submission · R2 04:08</td>
+                        <td class="name">Jaun Diaz</td>
+                        <td class="fighter-img fighter-image-right-3"></td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+        <!--embedded video-->
+        <div class="video-container">
+            <iframe class="video"
+            src="https://www.youtube.com/watch?v=5oo8BVAHyTY" 
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+            allowfullscreen>
+            </iframe>
+        </div>
+
+    </main>
+
+    <!--sign up button-->
+    <footer>
+        <div class="signup-footer">
+            <a class="signup-button" href="signup.html">SIGN UP</a>
+        </div>
+    </footer> 
+
+    <!--AI use for pop-up window-->
+    <div id="loginModal" class="modal-overlay">
+        <div class="modal-content">
+            <span class="close-button" id="closeModal">&times;</span>
+        
+            <form class="signup-form">
+                <h1>Enter your Credentials</h1>
+                <br><br>
+
+                <label for="email">Enter your email:</label>
+                <input type="email" id="email" name="email">
+                <br><br>
+
+                <label for="password">Enter your password:</label>
+                <input type="password" id="password" name="password">
+                <br><br>
+
+                <input type="submit" name="submit" id="submit" value="Login">
+                <input type="reset" name="reset" id="reset">
+            </form>
+        </div>
+    </div>
+    <script>
+        // Get elements
+        const modal = document.getElementById("loginModal");
+        const loginBtn = document.getElementById("loginBtn");
+        const closeBtn = document.getElementById("closeModal");
+
+        // 1. Open the modal when login button is clicked
+        loginBtn.addEventListener("click", function(event) {
+            event.preventDefault(); // Prevents the page from reloading/jumping
+            modal.style.display = "block";
+        });
+
+        // 2. Close the modal when the 'X' is clicked
+        closeBtn.addEventListener("click", function() {
+            modal.style.display = "none";
+        });
+
+        // 3. Close the modal if user clicks outside the login box
+        window.addEventListener("click", function(event) {
+            if (event.target === modal) {
+                modal.style.display = "none";
+            }
+        });
+    </script>
+    <!--End of AI use for pop-up window-->
+</body>
+</html>

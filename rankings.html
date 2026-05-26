@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>RESULTS - Rankings</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body class="main-bckgrnd-img">
+    <header>
+        <div class="nav-container">
+            <!-- links to homepage-->
+            <div class="logo-container">
+                <a href="index.html" class="logo"><img src="RESULTS__UFC__logo-removebg-preview.png" alt="LOGO"></a>
+            </div>
+            <nav>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="rankings.html">Rankings</a></li>
+                    <li><a href="athletes.html">Athletes</a></li>
+                    <li><a href="signup.html">Sign Up</a></li>
+                </ul>
+            </nav>
+            <div>
+                <a href="#" id="loginBtn" class="login-button">LOGIN</a>
+            </div>
+        </div>
+    </header>
+    <div>
+        <h1 class="rankings-title">Pound-for-Pound Rankings</h1>
+    </div>
+    <main class="main-body">
+        
+        <table class="rankings-table">
+            <thead>
+                <tr>
+                    <th>Rank</th>
+                    <th>Athlete</th>
+                    <th>Nickname</th>
+                    <th>Weight Class</th>
+                    <th>Record (W-L-D)</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>1</td>
+                    <td>Islam Makhachev</td>
+                    <td>"---"</td>
+                    <td>Welterweight</td>
+                    <td>28-1-0</td>
+                </tr>
+                <tr>
+                    <td>2</td>
+                    <td>Ilia Topuria</td>
+                    <td>"EL MATADOR"</td>
+                    <td>Lightweight</td>
+                    <td>17-0-0</td>
+                </tr>
+                <tr>
+                    <td>3</td>
+                    <td>Alexander Volkanovski</td>
+                    <td>"THE GREAT"</td>
+                    <td>Featherweight</td>
+                    <td>28-4-0</td>
+                </tr>
+                <tr>
+                    <td>4</td>
+                    <td>Alex Pereira</td>
+                    <td>"POATON"</td>
+                    <td>Heavyweight</td>
+                    <td>13-3-0</td>
+                </tr>
+                <tr>
+                    <td>5</td>
+                    <td>Peter Yan</td>
+                    <td>"NO MERCY"</td>
+                    <td>Bantamweight</td>
+                    <td>20-5-0</td>
+                </tr>
+
+            </tbody>
+        </table>
+        <br>
+        <br>
+        <div class="link-to-ufc">
+            <h2><a href="https://www.ufc.com/rankings" target="blank">VISIT</a> to view the FULL list of UPDATED Rankings</h2>
+        </div>
+    </main>
+    <footer>
+        <div class="signup-footer">
+            <a class="signup-button" href="signup.html">SIGN UP</a>
+        </div>
+    </footer>
+
+    <!--Start of AI use for pop-up window-->
+    <div id="loginModal" class="modal-overlay">
+        <div class="modal-content">
+            <span class="close-button" id="closeModal">&times;</span>
+        
+            <form class="signup-form">
+                <h1>Enter your Credentials</h1>
+                <br><br>
+
+                <label for="email">Enter your email:</label>
+                <input type="email" id="email" name="email">
+                <br><br>
+
+                <label for="password">Enter your password:</label>
+                <input type="password" id="password" name="password">
+                <br><br>
+
+                <input type="submit" name="submit" id="submit" value="Login">
+                <input type="reset" name="reset" id="reset">
+            </form>
+        </div>
+    </div>
+    <script>
+        // Get elements
+        const modal = document.getElementById("loginModal");
+        const loginBtn = document.getElementById("loginBtn");
+        const closeBtn = document.getElementById("closeModal");
+
+        // 1. Open the modal when login button is clicked
+        loginBtn.addEventListener("click", function(event) {
+            event.preventDefault(); // Prevents the page from reloading/jumping
+            modal.style.display = "block";
+        });
+
+        // 2. Close the modal when the 'X' is clicked
+        closeBtn.addEventListener("click", function() {
+            modal.style.display = "none";
+        });
+
+        // 3. Close the modal if user clicks outside the login box
+        window.addEventListener("click", function(event) {
+            if (event.target === modal) {
+                modal.style.display = "none";
+            }
+        });
+    </script>
+    <!--End of AI use for pop-up window-->
+</body>
+</html>

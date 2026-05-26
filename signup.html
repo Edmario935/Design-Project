@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>RESULTS - Sign Up</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body class="background-img">
+    <header>
+        <div class="nav-container">
+            <!-- links to homepage -->
+            <div class="logo-container">
+                <a href="index.html" class="logo"><img src="RESULTS__UFC__logo-removebg-preview.png" alt="LOGO"></a>
+            </div>
+            <nav>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="rankings.html">Rankings</a></li>
+                    <li><a href="athletes.html">Athletes</a></li>
+                    <li><a href="signup.html">Sign Up</a></li>
+                </ul>
+            </nav>
+            <div>
+                <a href="#" id="loginBtn" class="login-button">LOGIN</a>
+            </div>
+        </div>
+    </header>
+    
+    <main >
+    <!--sign up banner-->
+        <h1 class="signup-title">Sign Up to our NEWSLETTER</h1>
+        <br>
+    <!--Newsletter Form-->
+        <form class="signup-form">
+            <h1>Enter your Information</h1>
+            <br><br>
+            <label for="email">Enter your email:</label>
+            <input type="email" id="email" name="email">
+            <br><br>
+
+            <label for="password">Enter your password</label>
+            <input type="password" id="password" name="password">
+            <br><br>
+
+            <label for="password">Confirm your password</label>
+            <input type="password" id="confirm-password" name="confirm-password">
+            <br><br>
+
+            <p>Select your Age Category:</p>
+            <br>
+            <input type="radio" name="age" value="0-10" id="option 1">
+            <label for="optional">0-21</label>
+            <input type="radio" name="age" value="11-20" id="option 2">
+            <label for="optional">22-50</label>
+            <input type="radio" name="age" value="21+" id="option 3">
+            <label for="optional">51+</label>
+            <br><br>
+
+            <h2>How did you FIND OUT About US</h2>
+            <br>
+            <label for="question">Select:</label>
+            <select name="question" id="question">
+            <option value="q1">Friends and Family</option>
+            <option value="q2">Social Media</option>
+            <option value="q3">Search Egines (e.g. Google, etc.)?</option>    
+            </select>
+            <br><br>
+            <h2><u>More Information</u></h2>
+            <br><br>
+            <label for="bio">Explain what you wish to receive:</label><br>
+            <textarea name="bio" id="bio" cols="30" rows="10" placeholder="Write Here"></textarea>
+            <br><br>
+
+            <!--<label for="myfile">Upload a Picture</label>
+            <input type="file" name="myfile" id="myfile">
+            <br><br>
+            -->
+
+            <label for="cc">Enter your Credit Card Information</label>
+            <input type="text" name="cc" id="cc" min="16" max="16" pattern="{0-3}">
+            <br><br>
+
+            <input type="submit" name="submit" id="submit">
+            <input type="reset" name="reset" id="reset">
+        </form>
+    </main>
+
+    <!--Start AI use for pop-up window-->
+    <div id="loginModal" class="modal-overlay">
+        <div class="modal-content">
+            <span class="close-button" id="closeModal">&times;</span>
+        
+            <form class="signup-form">
+                <h1>Enter your Credentials</h1>
+                <br><br>
+
+                <label for="email">Enter your email:</label>
+                <input type="email" id="email" name="email">
+                <br><br>
+
+                <label for="password">Enter your password:</label>
+                <input type="password" id="password" name="password">
+                <br><br>
+
+                <input type="submit" name="submit" id="submit" value="Login">
+                <input type="reset" name="reset" id="reset">
+            </form>
+        </div>
+    </div>
+    <script>
+        // Get elements
+        const modal = document.getElementById("loginModal");
+        const loginBtn = document.getElementById("loginBtn");
+        const closeBtn = document.getElementById("closeModal");
+
+        // 1. Open the modal when login button is clicked
+        loginBtn.addEventListener("click", function(event) {
+            event.preventDefault(); // Prevents the page from reloading/jumping
+            modal.style.display = "block";
+        });
+
+        // 2. Close the modal when the 'X' is clicked
+        closeBtn.addEventListener("click", function() {
+            modal.style.display = "none";
+        });
+
+        // 3. Close the modal if user clicks outside the login box
+        window.addEventListener("click", function(event) {
+            if (event.target === modal) {
+                modal.style.display = "none";
+            }
+        });
+    </script>
+    <!--End of AI use for pop-up window-->
+</body>
